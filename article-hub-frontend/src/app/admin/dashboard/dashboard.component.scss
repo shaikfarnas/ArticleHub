@@ -1,0 +1,33 @@
+.row {
+  display: flex;
+  justify-content: space-between; /* Optional: to evenly space out the columns */
+  gap: 16px; /* Optional: to add space between the columns */
+}
+
+.column {
+  flex: 1; /* Ensures columns share equal space */
+  padding: 0 8px;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  margin: 8px;
+  padding: 20px; /* Increased padding for more internal space */
+  height: 150px; /* You can change the height value as needed */
+  background-color: #f5f5f5; /* Optional background color */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.title {
+  margin: 8px;
+  padding: 10px;
+  text-align: center !important;
+  font-size: 24px; /* Make the title bigger */
+}
+
+.container {
+  padding: 0 16px;
+}

@@ -1,0 +1,43 @@
+<body>
+    <div class="login-card">
+        <!-- Logo -->
+        <div class="logo">
+            <mat-icon>lock</mat-icon>
+        </div>
+
+        <!-- Title -->
+        <div class="title">Login</div>
+
+        <!-- Form -->
+        <form [formGroup]="loginForm" class="form-container">
+            <!-- Email Field -->
+            <mat-form-field class="form-field" appearance="outline">
+                <mat-label>Email</mat-label>
+                <input matInput formControlName="email" required>
+                <mat-error *ngIf="loginForm.controls.email.invalid && loginForm.controls.email.touched">
+                    <span *ngIf="loginForm.controls.email.errors.required">Email is required.</span>
+                    <span *ngIf="loginForm.controls.email.errors.pattern">Invalid email format.</span>
+                </mat-error>
+            </mat-form-field>
+
+            <!-- Password Field -->
+            <mat-form-field class="form-field" appearance="outline">
+                <mat-label>Password</mat-label>
+                <input matInput formControlName="password" type="password" required>
+                <mat-error *ngIf="loginForm.controls.password.invalid && loginForm.controls.password.touched">
+                    Password is required.
+                </mat-error>
+            </mat-form-field>
+
+            <!-- Login Button -->
+            <button mat-raised-button [disabled]="!loginForm.valid" (click)="handleSubmit()" color="primary">
+                Login
+            </button>
+        </form>
+
+        <!-- Back Link -->
+        <div class="back-link">
+            <span (click)="onBack()">Back</span>
+        </div>
+    </div>
+</body>

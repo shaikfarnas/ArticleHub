@@ -1,0 +1,40 @@
+<mat-toolbar [color]="themeService.getTheme()" class="mat-elevation-z4">
+  <span class="toolbar-title">📚 Article Hub</span>
+  <span class="spacer"></span>
+</mat-toolbar>
+
+<mat-card>
+  <b><span>Welcome Admin!!</span></b>
+</mat-card>  
+
+<body>
+<br>
+<div class="row">
+    <div class="column">
+        <div class="card">
+            <div class="container">
+                <button mat-raised-button [color]="themeService.getTheme()"><h2 class="title" >Users</h2></button>
+                <h1 class="title">{{userCount}}</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="column">
+        <div class="card">
+            <div class="container">
+               <button mat-raised-button  [color]="themeService.getTheme()" http="/"> <h2 class="title" >Categories</h2></button>
+                <h1 class="title">{{categoryCount}}</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="column">
+        <div class="card">
+            <div class="container">
+               <button mat-raised-button  [color]="themeService.getTheme()"> <h2 class="title">Articles</h2></button>
+                <h1 class="title">{{articleCount}}</h1>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
