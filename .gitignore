@@ -1,4 +1,6 @@
 # Java/Spring Boot
+echo ".angular/cache/" >> .gitignore
+
 target/
 *.class
 *.log
@@ -17,3 +19,8 @@ package-lock.json
 # OS files
 .DS_Store
 Thumbs.db
+
+.angular/cache/
+
+
+
