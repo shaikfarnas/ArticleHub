@@ -1,27 +1,8 @@
+# Ignore Angular cache files
+article-hub-frontend/.angular/cache/
 
-# Java/Spring Boot
-echo ".angular/cache/" >> .gitignore
-
-target/
-*.class
-*.log
-*.war
-*.jar
-.classpath
-.project
-.settings/
-
-# Node/Angular
+# Optional: Ignore other common folders
 node_modules/
 dist/
-npm-debug.log
-package-lock.json
-
-# OS files
-.DS_Store
-Thumbs.db
-
-.angular/cache/
-
-
+*.log
 
